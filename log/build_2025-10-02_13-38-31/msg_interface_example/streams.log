@@ -1,0 +1,345 @@
+[0.012s] Invoking command in '/home/computer_14/my_ws/build/msg_interface_example': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --build /home/computer_14/my_ws/build/msg_interface_example -- -j16 -l16
+[0.023s] -- Found ament_cmake: 2.0.7 (/opt/ros/iron/share/ament_cmake/cmake)
+[0.111s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.115s] -- Found builtin_interfaces: 1.6.0 (/opt/ros/iron/share/builtin_interfaces/cmake)
+[0.169s] -- Found rosidl_generator_c: 4.0.1 (/opt/ros/iron/share/rosidl_generator_c/cmake)
+[0.178s] -- Found rosidl_generator_cpp: 4.0.1 (/opt/ros/iron/share/rosidl_generator_cpp/cmake)
+[0.188s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.198s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.208s] -- Found rosidl_default_generators: 1.5.0 (/opt/ros/iron/share/rosidl_default_generators/cmake)
+[0.213s] -- Found rosidl_adapter: 4.0.1 (/opt/ros/iron/share/rosidl_adapter/cmake)
+[0.579s] -- Found ament_cmake_ros: 0.11.2 (/opt/ros/iron/share/ament_cmake_ros/cmake)
+[0.776s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.851s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.866s] -- Found python_cmake_module: 0.10.2 (/opt/ros/iron/share/python_cmake_module/cmake)
+[0.883s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.883s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.883s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.912s] -- Configuring done
+[0.960s] -- Generating done
+[0.970s] -- Build files have been written to: /home/computer_14/my_ws/build/msg_interface_example
+[0.991s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[0.995s] [  1%] Built target ament_cmake_python_symlink_msg_interface_example
+[1.188s] running egg_info
+[1.189s] writing msg_interface_example.egg-info/PKG-INFO
+[1.189s] writing dependency_links to msg_interface_example.egg-info/dependency_links.txt
+[1.189s] writing top-level names to msg_interface_example.egg-info/top_level.txt
+[1.190s] reading manifest file 'msg_interface_example.egg-info/SOURCES.txt'
+[1.191s] writing manifest file 'msg_interface_example.egg-info/SOURCES.txt'
+[1.208s] [  1%] Built target ament_cmake_python_build_msg_interface_example_egg
+[1.256s] [  1%] Built target msg_interface_example__rosidl_generator_type_description
+[1.261s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.267s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.135s] [  3%] Built target msg_interface_example__cpp
+[2.275s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_generator_c[0m
+[2.287s] [  7%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/msg/detail/two_text_message__type_support.c.o[0m
+[2.287s] [  7%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/msg/detail/two_num_sum__description.c.o[0m
+[2.288s] [  8%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/msg/detail/two_text_message__description.c.o[0m
+[2.288s] [  9%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/msg/detail/two_text_message__functions.c.o[0m
+[2.288s] [  9%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/msg/detail/two_num_sum__functions.c.o[0m
+[2.288s] [ 10%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/msg/detail/two_num_sum__type_support.c.o[0m
+[2.290s] [ 11%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/srv/detail/two_string_service__description.c.o[0m
+[2.291s] [ 13%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/srv/detail/plus_service__description.c.o[0m
+[2.291s] [ 16%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/srv/detail/plus_service__functions.c.o[0m
+[2.291s] [ 16%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/srv/detail/two_string_service__type_support.c.o[0m
+[2.291s] [ 16%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/srv/detail/plus_service__type_support.c.o[0m
+[2.291s] [ 17%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/srv/detail/two_string_service__functions.c.o[0m
+[2.291s] [ 19%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/action/detail/fibonacci__description.c.o[0m
+[2.291s] [ 20%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/action/detail/fibonacci__functions.c.o[0m
+[2.291s] [ 21%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/action/detail/fibonacci__type_support.c.o[0m
+[2.292s] [ 22%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/action/detail/calculator__description.c.o[0m
+[2.349s] [ 23%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/action/detail/calculator__type_support.c.o[0m
+[2.350s] [ 25%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_c.dir/rosidl_generator_c/msg_interface_example/action/detail/calculator__functions.c.o[0m
+[2.450s] [ 26%] [32m[1mLinking C shared library libmsg_interface_example__rosidl_generator_c.so[0m
+[2.510s] [ 26%] Built target msg_interface_example__rosidl_generator_c
+[2.515s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.516s] [ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.516s] [ 30%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.516s] [ 30%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.516s] [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.516s] [ 33%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.967s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_cpp[0m
+[2.980s] [ 35%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msg_interface_example/msg/two_text_message__type_support.cpp.o[0m
+[2.980s] [ 35%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msg_interface_example/msg/two_num_sum__type_support.cpp.o[0m
+[2.980s] [ 36%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msg_interface_example/srv/two_string_service__type_support.cpp.o[0m
+[2.981s] [ 38%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msg_interface_example/srv/plus_service__type_support.cpp.o[0m
+[2.988s] [ 39%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msg_interface_example/action/calculator__type_support.cpp.o[0m
+[2.989s] [ 40%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msg_interface_example/action/fibonacci__type_support.cpp.o[0m
+[3.017s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_c[0m
+[3.026s] [ 42%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_c.dir/rosidl_typesupport_c/msg_interface_example/srv/plus_service__type_support.cpp.o[0m
+[3.026s] [ 42%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_c.dir/rosidl_typesupport_c/msg_interface_example/msg/two_num_sum__type_support.cpp.o[0m
+[3.026s] [ 44%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_c.dir/rosidl_typesupport_c/msg_interface_example/msg/two_text_message__type_support.cpp.o[0m
+[3.026s] [ 45%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_c.dir/rosidl_typesupport_c/msg_interface_example/srv/two_string_service__type_support.cpp.o[0m
+[3.027s] [ 46%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_c.dir/rosidl_typesupport_c/msg_interface_example/action/calculator__type_support.cpp.o[0m
+[3.027s] [ 47%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_c.dir/rosidl_typesupport_c/msg_interface_example/action/fibonacci__type_support.cpp.o[0m
+[3.081s] [ 48%] [32m[1mLinking CXX shared library libmsg_interface_example__rosidl_typesupport_c.so[0m
+[3.137s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_introspection_cpp[0m
+[3.150s] [ 50%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msg_interface_example/msg/detail/two_num_sum__type_support.cpp.o[0m
+[3.151s] [ 52%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msg_interface_example/srv/detail/plus_service__type_support.cpp.o[0m
+[3.151s] [ 52%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msg_interface_example/srv/detail/two_string_service__type_support.cpp.o[0m
+[3.152s] [ 54%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msg_interface_example/action/detail/fibonacci__type_support.cpp.o[0m
+[3.152s] [ 54%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msg_interface_example/action/detail/calculator__type_support.cpp.o[0m
+[3.157s] [ 55%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msg_interface_example/msg/detail/two_text_message__type_support.cpp.o[0m
+[3.164s] [ 55%] Built target msg_interface_example__rosidl_typesupport_c
+[3.258s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_introspection_c[0m
+[3.270s] [ 57%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msg_interface_example/msg/detail/two_num_sum__type_support.c.o[0m
+[3.271s] [ 58%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msg_interface_example/msg/detail/two_text_message__type_support.c.o[0m
+[3.314s] [ 59%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msg_interface_example/srv/detail/plus_service__type_support.c.o[0m
+[3.322s] [ 60%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msg_interface_example/srv/detail/two_string_service__type_support.c.o[0m
+[3.380s] [ 61%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msg_interface_example/action/detail/fibonacci__type_support.c.o[0m
+[3.396s] [ 63%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msg_interface_example/action/detail/calculator__type_support.c.o[0m
+[3.474s] [ 64%] [32m[1mLinking C shared library libmsg_interface_example__rosidl_typesupport_introspection_c.so[0m
+[3.495s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_fastrtps_c[0m
+[3.526s] [ 65%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msg_interface_example/msg/detail/two_text_message__type_support_c.cpp.o[0m
+[3.534s] [ 66%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msg_interface_example/msg/detail/two_num_sum__type_support_c.cpp.o[0m
+[3.547s] [ 67%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msg_interface_example/srv/detail/plus_service__type_support_c.cpp.o[0m
+[3.552s] [ 69%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msg_interface_example/srv/detail/two_string_service__type_support_c.cpp.o[0m
+[3.558s] [ 69%] Built target msg_interface_example__rosidl_typesupport_introspection_c
+[3.560s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_fastrtps_cpp[0m
+[3.567s] [ 70%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msg_interface_example/action/detail/fibonacci__type_support_c.cpp.o[0m
+[3.581s] [ 71%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msg_interface_example/msg/detail/dds_fastrtps/two_text_message__type_support.cpp.o[0m
+[3.668s] [ 72%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msg_interface_example/msg/detail/dds_fastrtps/two_num_sum__type_support.cpp.o[0m
+[3.685s] [ 76%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msg_interface_example/srv/detail/dds_fastrtps/plus_service__type_support.cpp.o[0m
+[3.685s] [ 76%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msg_interface_example/srv/detail/dds_fastrtps/two_string_service__type_support.cpp.o[0m
+[3.685s] [ 76%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msg_interface_example/action/detail/calculator__type_support_c.cpp.o[0m
+[3.814s] [ 77%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msg_interface_example/action/detail/dds_fastrtps/fibonacci__type_support.cpp.o[0m
+[3.851s] [ 78%] [32mBuilding CXX object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msg_interface_example/action/detail/dds_fastrtps/calculator__type_support.cpp.o[0m
+[4.077s] [ 79%] [32m[1mLinking CXX shared library libmsg_interface_example__rosidl_typesupport_cpp.so[0m
+[4.149s] [ 80%] [32m[1mLinking CXX shared library libmsg_interface_example__rosidl_typesupport_fastrtps_c.so[0m
+[4.217s] [ 80%] Built target msg_interface_example__rosidl_typesupport_cpp
+[4.249s] [ 82%] [32m[1mLinking CXX shared library libmsg_interface_example__rosidl_typesupport_introspection_cpp.so[0m
+[4.260s] [ 82%] Built target msg_interface_example__rosidl_typesupport_fastrtps_c
+[4.343s] [ 82%] Built target msg_interface_example__rosidl_typesupport_introspection_cpp
+[4.672s] [ 83%] [32m[1mLinking CXX shared library libmsg_interface_example__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.754s] [ 83%] Built target msg_interface_example__rosidl_typesupport_fastrtps_cpp
+[4.764s] [ 83%] Built target msg_interface_example
+[4.774s] [ 84%] [34m[1mGenerating Python code for ROS interfaces[0m
+[6.188s] [ 84%] Built target msg_interface_example__py
+[6.195s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_generator_py[0m
+[6.207s] [ 86%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_py.dir/rosidl_generator_py/msg_interface_example/msg/_two_text_message_s.c.o[0m
+[6.207s] [ 86%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_py.dir/rosidl_generator_py/msg_interface_example/msg/_two_num_sum_s.c.o[0m
+[6.207s] [ 88%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_py.dir/rosidl_generator_py/msg_interface_example/srv/_two_string_service_s.c.o[0m
+[6.207s] [ 89%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_py.dir/rosidl_generator_py/msg_interface_example/action/_fibonacci_s.c.o[0m
+[6.208s] [ 90%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_py.dir/rosidl_generator_py/msg_interface_example/srv/_plus_service_s.c.o[0m
+[6.209s] [ 91%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_generator_py.dir/rosidl_generator_py/msg_interface_example/action/_calculator_s.c.o[0m
+[6.356s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/msg_interface_example/libmsg_interface_example__rosidl_generator_py.so[0m
+[6.408s] [ 92%] Built target msg_interface_example__rosidl_generator_py
+[6.414s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_introspection_c__pyext[0m
+[6.414s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_c__pyext[0m
+[6.414s] [35m[1mConsolidate compiler generated dependencies of target msg_interface_example__rosidl_typesupport_fastrtps_c__pyext[0m
+[6.421s] [ 96%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/msg_interface_example/_msg_interface_example_s.ep.rosidl_typesupport_c.c.o[0m
+[6.421s] [ 96%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/msg_interface_example/_msg_interface_example_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.421s] [ 96%] [32mBuilding C object CMakeFiles/msg_interface_example__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/msg_interface_example/_msg_interface_example_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.550s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/msg_interface_example/msg_interface_example_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.553s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/msg_interface_example/msg_interface_example_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.554s] [100%] [32m[1mLinking C shared library rosidl_generator_py/msg_interface_example/msg_interface_example_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.598s] [100%] Built target msg_interface_example__rosidl_typesupport_fastrtps_c__pyext
+[6.599s] [100%] Built target msg_interface_example__rosidl_typesupport_introspection_c__pyext
+[6.599s] [100%] Built target msg_interface_example__rosidl_typesupport_c__pyext
+[6.606s] Invoked command in '/home/computer_14/my_ws/build/msg_interface_example' returned '0': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --build /home/computer_14/my_ws/build/msg_interface_example -- -j16 -l16
+[6.612s] Invoking command in '/home/computer_14/my_ws/build/msg_interface_example': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --install /home/computer_14/my_ws/build/msg_interface_example
+[6.616s] -- Install configuration: ""
+[6.617s] -- Execute custom install script
+[6.617s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/ament_index/resource_index/rosidl_interfaces/msg_interface_example
+[6.617s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/msg/TwoTextMessage.json
+[6.617s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/msg/TwoNumSum.json
+[6.617s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/PlusService.json
+[6.617s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/TwoStringService.json
+[6.617s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/action/Fibonacci.json
+[6.618s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/action/Calculator.json
+[6.623s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/calculator.h
+[6.627s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__functions.h
+[6.632s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__struct.h
+[6.636s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__type_support.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__functions.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__struct.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__type_support.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/fibonacci.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__functions.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__struct.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__type_support.h
+[6.641s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__functions.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__struct.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__type_support.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/rosidl_generator_c__visibility_control.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/two_num_sum.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/two_text_message.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__functions.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__struct.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__type_support.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__functions.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__struct.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__type_support.h
+[6.642s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/plus_service.h
+[6.643s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/two_string_service.h
+[6.643s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/library_path.sh
+[6.643s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/library_path.dsv
+[6.643s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__rosidl_typesupport_fastrtps_c.h
+[6.647s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__rosidl_typesupport_fastrtps_c.h
+[6.647s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__rosidl_typesupport_fastrtps_c.h
+[6.647s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__rosidl_typesupport_fastrtps_c.h
+[6.647s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.648s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__rosidl_typesupport_fastrtps_c.h
+[6.648s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__rosidl_typesupport_fastrtps_c.h
+[6.648s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/calculator.hpp
+[6.652s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__builder.hpp
+[6.656s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__struct.hpp
+[6.660s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__traits.hpp
+[6.665s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__builder.hpp
+[6.665s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__struct.hpp
+[6.665s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__traits.hpp
+[6.665s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/fibonacci.hpp
+[6.665s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__builder.hpp
+[6.665s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__struct.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__traits.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__builder.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__struct.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__traits.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/two_num_sum.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/two_text_message.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__builder.hpp
+[6.666s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__struct.hpp
+[6.667s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__traits.hpp
+[6.667s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__builder.hpp
+[6.667s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__struct.hpp
+[6.667s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__traits.hpp
+[6.667s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/plus_service.hpp
+[6.667s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/two_string_service.hpp
+[6.667s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__rosidl_typesupport_fastrtps_cpp.hpp
+[6.671s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__rosidl_typesupport_fastrtps_cpp.hpp
+[6.671s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__rosidl_typesupport_fastrtps_cpp.hpp
+[6.671s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__rosidl_typesupport_fastrtps_cpp.hpp
+[6.671s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.671s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__rosidl_typesupport_fastrtps_cpp.hpp
+[6.671s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__rosidl_typesupport_fastrtps_cpp.hpp
+[6.671s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__rosidl_typesupport_introspection_c.h
+[6.676s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__rosidl_typesupport_introspection_c.h
+[6.676s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__rosidl_typesupport_introspection_c.h
+[6.676s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__rosidl_typesupport_introspection_c.h
+[6.676s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.676s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__rosidl_typesupport_introspection_c.h
+[6.676s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__rosidl_typesupport_introspection_c.h
+[6.676s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/calculator__rosidl_typesupport_introspection_cpp.hpp
+[6.680s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/action/detail/fibonacci__rosidl_typesupport_introspection_cpp.hpp
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_num_sum__rosidl_typesupport_introspection_cpp.hpp
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/msg/detail/two_text_message__rosidl_typesupport_introspection_cpp.hpp
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/plus_service__rosidl_typesupport_introspection_cpp.hpp
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/include/msg_interface_example/msg_interface_example/srv/detail/two_string_service__rosidl_typesupport_introspection_cpp.hpp
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/pythonpath.sh
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/pythonpath.dsv
+[6.681s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example-0.0.0-py3.10.egg-info/PKG-INFO
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example-0.0.0-py3.10.egg-info/top_level.txt
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/__init__.py
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/_msg_interface_example_s.ep.rosidl_typesupport_c.c
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/_msg_interface_example_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/_msg_interface_example_s.ep.rosidl_typesupport_introspection_c.c
+[6.682s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/__init__.py
+[6.682s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/_calculator.py
+[6.686s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/_calculator_s.c
+[6.691s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/_fibonacci.py
+[6.691s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/_fibonacci_s.c
+[6.691s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/libmsg_interface_example__rosidl_generator_py.so
+[6.691s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/__init__.py
+[6.691s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/_two_num_sum.py
+[6.691s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/_two_num_sum_s.c
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/_two_text_message.py
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/_two_text_message_s.c
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg_interface_example_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg_interface_example_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg_interface_example_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/__init__.py
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/_plus_service.py
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/_plus_service_s.c
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/_two_string_service.py
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/_two_string_service_s.c
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg_interface_example_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.692s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg_interface_example_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.693s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg_interface_example_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.693s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/msg/TwoTextMessage.idl
+[6.693s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/msg/TwoNumSum.idl
+[6.693s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/PlusService.idl
+[6.693s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/TwoStringService.idl
+[6.693s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/action/Fibonacci.idl
+[6.693s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/action/Calculator.idl
+[6.697s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/msg/TwoTextMessage.msg
+[6.697s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/msg/TwoNumSum.msg
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/PlusService.srv
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/PlusService_Request.msg
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/PlusService_Response.msg
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/TwoStringService.srv
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/TwoStringService_Request.msg
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/srv/TwoStringService_Response.msg
+[6.698s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/action/Fibonacci.action
+[6.698s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/action/Calculator.action
+[6.702s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/ament_index/resource_index/package_run_dependencies/msg_interface_example
+[6.702s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/ament_index/resource_index/parent_prefix_path/msg_interface_example
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/ament_prefix_path.sh
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/ament_prefix_path.dsv
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/path.sh
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/environment/path.dsv
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/local_setup.bash
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/local_setup.sh
+[6.703s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/local_setup.zsh
+[6.704s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/local_setup.dsv
+[6.704s] -- Symlinking: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/package.dsv
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/ament_index/resource_index/packages/msg_interface_example
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/rosidl_cmake-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/ament_cmake_export_libraries-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/ament_cmake_export_targets-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.708s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_exampleConfig.cmake
+[6.709s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_exampleConfig-version.cmake
+[6.709s] -- Up-to-date symlink: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/package.xml
+[6.710s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_generator_c.so
+[6.710s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_generator_c.so" to ""
+[6.711s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_fastrtps_c.so
+[6.711s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_fastrtps_c.so" to ""
+[6.712s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_fastrtps_cpp.so
+[6.713s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.714s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_introspection_c.so
+[6.714s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_introspection_c.so" to ""
+[6.715s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_c.so
+[6.715s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_c.so" to ""
+[6.716s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_introspection_cpp.so
+[6.716s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_introspection_cpp.so" to ""
+[6.717s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_cpp.so
+[6.718s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_typesupport_cpp.so" to ""
+[6.755s] Listing '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example'...
+[6.755s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/__init__.py'...
+[6.755s] Listing '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action'...
+[6.755s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/__init__.py'...
+[6.755s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/_calculator.py'...
+[6.755s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/action/_fibonacci.py'...
+[6.756s] Listing '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg'...
+[6.756s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/__init__.py'...
+[6.756s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/_two_num_sum.py'...
+[6.756s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/msg/_two_text_message.py'...
+[6.756s] Listing '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv'...
+[6.756s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/__init__.py'...
+[6.756s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/_plus_service.py'...
+[6.756s] Compiling '/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages/msg_interface_example/srv/_two_string_service.py'...
+[6.759s] -- Installing: /home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_generator_py.so
+[6.760s] -- Set runtime path of "/home/computer_14/my_ws/install/msg_interface_example/lib/libmsg_interface_example__rosidl_generator_py.so" to ""
+[6.760s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_generator_cExport.cmake
+[6.760s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_generator_cExport-noconfig.cmake
+[6.760s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_typesupport_fastrtps_cExport.cmake
+[6.760s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.761s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_generator_cppExport.cmake
+[6.761s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.761s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.761s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_introspection_cExport.cmake
+[6.761s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.762s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_cExport.cmake
+[6.762s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_cExport-noconfig.cmake
+[6.762s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_introspection_cppExport.cmake
+[6.762s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.763s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_cppExport.cmake
+[6.763s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/msg_interface_example__rosidl_typesupport_cppExport-noconfig.cmake
+[6.763s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_generator_pyExport.cmake
+[6.763s] -- Up-to-date: /home/computer_14/my_ws/install/msg_interface_example/share/msg_interface_example/cmake/export_msg_interface_example__rosidl_generator_pyExport-noconfig.cmake
+[6.765s] Invoked command in '/home/computer_14/my_ws/build/msg_interface_example' returned '0': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --install /home/computer_14/my_ws/build/msg_interface_example

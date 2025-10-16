@@ -1,0 +1,1 @@
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_typesupport_introspection_cpp/msg_interface_example/msg/detail/two_text_message__rosidl_typesupport_introspection_cpp.hpp

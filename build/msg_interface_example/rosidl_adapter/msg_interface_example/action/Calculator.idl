@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from msg_interface_example/action/Calculator.action
+// generated code does not contain a copyright notice
+
+
+module msg_interface_example {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct Calculator_Goal {
+      int8 num_a;
+
+      int8 num_b;
+
+      string char_operator;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct Calculator_Result {
+      float cal_result;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct Calculator_Feedback {
+      int8 count;
+    };
+  };
+};

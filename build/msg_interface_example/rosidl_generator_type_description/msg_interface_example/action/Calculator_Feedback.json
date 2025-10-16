@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "msg_interface_example/action/Calculator_Feedback",
+      "fields": [
+        {
+          "name": "count",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "msg_interface_example/action/Calculator_Feedback",
+      "hash_string": "RIHS01_3753681f8d84917f221b7fbe740dd2a4a6174eba9b90f2ccc30a2c4bcaefbb39"
+    }
+  ]
+}

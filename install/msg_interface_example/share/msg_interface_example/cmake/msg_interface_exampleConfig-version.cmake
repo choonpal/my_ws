@@ -1,0 +1,1 @@
+/home/computer_14/my_ws/build/msg_interface_example/ament_cmake_core/msg_interface_exampleConfig-version.cmake

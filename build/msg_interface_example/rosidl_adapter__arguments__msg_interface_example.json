@@ -1,0 +1,11 @@
+{
+  "package_name": "msg_interface_example",
+  "non_idl_tuples": [
+    "/home/computer_14/my_ws/src/msg_interface_example:msg/TwoTextMessage.msg",
+    "/home/computer_14/my_ws/src/msg_interface_example:msg/TwoNumSum.msg",
+    "/home/computer_14/my_ws/src/msg_interface_example:srv/PlusService.srv",
+    "/home/computer_14/my_ws/src/msg_interface_example:srv/TwoStringService.srv",
+    "/home/computer_14/my_ws/src/msg_interface_example:action/Fibonacci.action",
+    "/home/computer_14/my_ws/src/msg_interface_example:action/Calculator.action"
+  ]
+}

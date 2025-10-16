@@ -1,0 +1,4 @@
+Invoking command in '/home/computer_14/my_ws/build/msg_interface_example': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --build /home/computer_14/my_ws/build/msg_interface_example -- -j16 -l16
+Invoked command in '/home/computer_14/my_ws/build/msg_interface_example' returned '0': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --build /home/computer_14/my_ws/build/msg_interface_example -- -j16 -l16
+Invoking command in '/home/computer_14/my_ws/build/msg_interface_example': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --install /home/computer_14/my_ws/build/msg_interface_example
+Invoked command in '/home/computer_14/my_ws/build/msg_interface_example' returned '0': CMAKE_PREFIX_PATH=/opt/ros/iron /usr/bin/cmake --install /home/computer_14/my_ws/build/msg_interface_example

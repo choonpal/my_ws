@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from msg_interface_example/srv/TwoStringService.srv
+// generated code does not contain a copyright notice
+
+
+module msg_interface_example {
+  module srv {
+    struct TwoStringService_Request {
+      string s_a;
+
+      string s_b;
+    };
+    struct TwoStringService_Response {
+      string s_sum;
+    };
+  };
+};

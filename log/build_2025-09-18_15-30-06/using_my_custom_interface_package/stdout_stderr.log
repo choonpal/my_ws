@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating using_my_custom_interface_package.egg-info
+writing using_my_custom_interface_package.egg-info/PKG-INFO
+writing dependency_links to using_my_custom_interface_package.egg-info/dependency_links.txt
+writing entry points to using_my_custom_interface_package.egg-info/entry_points.txt
+writing requirements to using_my_custom_interface_package.egg-info/requires.txt
+writing top-level names to using_my_custom_interface_package.egg-info/top_level.txt
+writing manifest file 'using_my_custom_interface_package.egg-info/SOURCES.txt'
+reading manifest file 'using_my_custom_interface_package.egg-info/SOURCES.txt'
+writing manifest file 'using_my_custom_interface_package.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/python3.10/site-packages/using-my-custom-interface-package.egg-link (link to .)
+Installing my_msg_publisher script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+Installing my_msg_subscriber script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+Installing sum_publisher script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+Installing sum_subscriber script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+
+Installed /home/computer_14/my_ws/build/using_my_custom_interface_package
+running symlink_data
+creating /home/computer_14/my_ws/install/using_my_custom_interface_package/share/ament_index
+creating /home/computer_14/my_ws/install/using_my_custom_interface_package/share/ament_index/resource_index
+creating /home/computer_14/my_ws/install/using_my_custom_interface_package/share/ament_index/resource_index/packages
+symbolically linking /home/computer_14/my_ws/build/using_my_custom_interface_package/resource/using_my_custom_interface_package -> /home/computer_14/my_ws/install/using_my_custom_interface_package/share/ament_index/resource_index/packages
+symbolically linking /home/computer_14/my_ws/build/using_my_custom_interface_package/package.xml -> /home/computer_14/my_ws/install/using_my_custom_interface_package/share/using_my_custom_interface_package

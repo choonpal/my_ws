@@ -1,0 +1,62 @@
+{
+  "package_name": "msg_interface_example",
+  "output_dir": "/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_cpp/msg_interface_example",
+  "template_dir": "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource",
+  "idl_tuples": [
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:msg/TwoTextMessage.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:msg/TwoNumSum.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:srv/PlusService.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:srv/TwoStringService.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:action/Fibonacci.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:action/Calculator.idl"
+  ],
+  "ros_interface_dependencies": [
+    "builtin_interfaces:/opt/ros/iron/share/builtin_interfaces/msg/Duration.idl",
+    "builtin_interfaces:/opt/ros/iron/share/builtin_interfaces/msg/Time.idl",
+    "service_msgs:/opt/ros/iron/share/service_msgs/msg/ServiceEventInfo.idl",
+    "action_msgs:/opt/ros/iron/share/action_msgs/msg/GoalInfo.idl",
+    "action_msgs:/opt/ros/iron/share/action_msgs/msg/GoalStatus.idl",
+    "action_msgs:/opt/ros/iron/share/action_msgs/msg/GoalStatusArray.idl",
+    "action_msgs:/opt/ros/iron/share/action_msgs/srv/CancelGoal.idl",
+    "unique_identifier_msgs:/opt/ros/iron/share/unique_identifier_msgs/msg/UUID.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../../../lib/python3.10/site-packages/rosidl_generator_cpp/__init__.py",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/action__builder.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/action__struct.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/action__traits.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/idl.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/idl__builder.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/idl__struct.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/idl__traits.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/msg__builder.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/msg__struct.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/msg__traits.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/srv__builder.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/srv__struct.hpp.em",
+    "/opt/ros/iron/share/rosidl_generator_cpp/cmake/../resource/srv__traits.hpp.em",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example/msg/TwoTextMessage.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example/msg/TwoNumSum.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example/srv/PlusService.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example/srv/TwoStringService.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example/action/Fibonacci.idl",
+    "/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example/action/Calculator.idl",
+    "/opt/ros/iron/share/builtin_interfaces/msg/Duration.idl",
+    "/opt/ros/iron/share/builtin_interfaces/msg/Time.idl",
+    "/opt/ros/iron/share/service_msgs/msg/ServiceEventInfo.idl",
+    "/opt/ros/iron/share/action_msgs/msg/GoalInfo.idl",
+    "/opt/ros/iron/share/action_msgs/msg/GoalStatus.idl",
+    "/opt/ros/iron/share/action_msgs/msg/GoalStatusArray.idl",
+    "/opt/ros/iron/share/action_msgs/srv/CancelGoal.idl",
+    "/opt/ros/iron/share/unique_identifier_msgs/msg/UUID.idl"
+  ],
+  "type_description_tuples": [
+    "msg/TwoTextMessage.idl:/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_type_description/msg_interface_example/msg/TwoTextMessage.json",
+    "msg/TwoNumSum.idl:/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_type_description/msg_interface_example/msg/TwoNumSum.json",
+    "srv/PlusService.idl:/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_type_description/msg_interface_example/srv/PlusService.json",
+    "srv/TwoStringService.idl:/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_type_description/msg_interface_example/srv/TwoStringService.json",
+    "action/Fibonacci.idl:/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_type_description/msg_interface_example/action/Fibonacci.json",
+    "action/Calculator.idl:/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_type_description/msg_interface_example/action/Calculator.json"
+  ]
+}

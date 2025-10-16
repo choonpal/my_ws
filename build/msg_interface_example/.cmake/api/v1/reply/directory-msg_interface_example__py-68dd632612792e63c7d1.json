@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "msg_interface_example__py",
+		"source" : "/home/computer_14/my_ws/build/msg_interface_example/msg_interface_example__py"
+	}
+}

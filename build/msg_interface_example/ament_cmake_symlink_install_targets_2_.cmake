@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_py/msg_interface_example/msg_interface_example_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" "TARGETS" "msg_interface_example__rosidl_typesupport_c__pyext" "DESTINATION" "lib/python3.10/site-packages/msg_interface_example")

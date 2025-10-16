@@ -1,0 +1,22 @@
+[0.565s] Invoking command in '/home/computer_14/my_ws/build/using_my_custom_interface_package': PYTHONPATH=/home/computer_14/my_ws/build/using_my_custom_interface_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/computer_14/my_ws/install/using_my_custom_interface_package/lib/python3.10/site-packages:/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages:/home/computer_14/my_ws/build/using_my_custom_interface_package:/home/computer_14/my_ws/install/using_my_custom_interface_package/lib/python3.10/site-packages:/home/computer_14/my_ws/build/my_rclpy_package:/home/computer_14/my_ws/install/my_rclpy_package/lib/python3.10/site-packages:/opt/ros/iron/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/computer_14/my_ws/build/using_my_custom_interface_package/build --no-deps symlink_data
+[0.752s] running develop
+[0.867s] running egg_info
+[0.867s] writing using_my_custom_interface_package.egg-info/PKG-INFO
+[0.868s] writing dependency_links to using_my_custom_interface_package.egg-info/dependency_links.txt
+[0.868s] writing entry points to using_my_custom_interface_package.egg-info/entry_points.txt
+[0.868s] writing requirements to using_my_custom_interface_package.egg-info/requires.txt
+[0.868s] writing top-level names to using_my_custom_interface_package.egg-info/top_level.txt
+[0.869s] reading manifest file 'using_my_custom_interface_package.egg-info/SOURCES.txt'
+[0.870s] writing manifest file 'using_my_custom_interface_package.egg-info/SOURCES.txt'
+[0.871s] running build_ext
+[0.871s] Creating /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/python3.10/site-packages/using-my-custom-interface-package.egg-link (link to .)
+[0.872s] Installing my_msg_publisher script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+[0.872s] Installing my_msg_subscriber script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+[0.872s] Installing service_client_test script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+[0.872s] Installing service_server_test script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+[0.872s] Installing sum_publisher script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+[0.873s] Installing sum_subscriber script to /home/computer_14/my_ws/install/using_my_custom_interface_package/lib/using_my_custom_interface_package
+[0.873s] 
+[0.873s] Installed /home/computer_14/my_ws/build/using_my_custom_interface_package
+[0.873s] running symlink_data
+[0.892s] Invoked command in '/home/computer_14/my_ws/build/using_my_custom_interface_package' returned '0': PYTHONPATH=/home/computer_14/my_ws/build/using_my_custom_interface_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/computer_14/my_ws/install/using_my_custom_interface_package/lib/python3.10/site-packages:/home/computer_14/my_ws/install/msg_interface_example/lib/python3.10/site-packages:/home/computer_14/my_ws/build/using_my_custom_interface_package:/home/computer_14/my_ws/install/using_my_custom_interface_package/lib/python3.10/site-packages:/home/computer_14/my_ws/build/my_rclpy_package:/home/computer_14/my_ws/install/my_rclpy_package/lib/python3.10/site-packages:/opt/ros/iron/lib/python3.10/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/computer_14/my_ws/build/using_my_custom_interface_package/build --no-deps symlink_data

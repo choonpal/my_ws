@@ -1,0 +1,9 @@
+source;share/using_my_custom_interface_package/hook/pythonpath.ps1
+source;share/using_my_custom_interface_package/hook/pythonpath.dsv
+source;share/using_my_custom_interface_package/hook/pythonpath.sh
+source;share/using_my_custom_interface_package/hook/ament_prefix_path.ps1
+source;share/using_my_custom_interface_package/hook/ament_prefix_path.dsv
+source;share/using_my_custom_interface_package/hook/ament_prefix_path.sh
+source;../../build/using_my_custom_interface_package/share/using_my_custom_interface_package/hook/pythonpath_develop.ps1
+source;../../build/using_my_custom_interface_package/share/using_my_custom_interface_package/hook/pythonpath_develop.dsv
+source;../../build/using_my_custom_interface_package/share/using_my_custom_interface_package/hook/pythonpath_develop.sh

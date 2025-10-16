@@ -1,0 +1,1 @@
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_generator_cpp/msg_interface_example/srv/detail/two_string_service__traits.hpp

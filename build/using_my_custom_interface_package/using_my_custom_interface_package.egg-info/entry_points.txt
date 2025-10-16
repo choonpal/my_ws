@@ -1,0 +1,15 @@
+[console_scripts]
+action_calc_client = using_my_custom_interface_package.action_calc_client:main
+action_calc_server = using_my_custom_interface_package.action_calc_server:main
+action_client = using_my_custom_interface_package.action_client:main
+action_server = using_my_custom_interface_package.action_server:main
+my_msg_publisher = using_my_custom_interface_package.my_msg_publisher:main
+my_msg_subscriber = using_my_custom_interface_package.my_msg_subscriber:main
+service_client_count = using_my_custom_interface_package.service_client_count:main
+service_client_test = using_my_custom_interface_package.service_client_test:main
+service_server_count = using_my_custom_interface_package.service_server_count:main
+service_server_test = using_my_custom_interface_package.service_server_test:main
+step_count = using_my_custom_interface_package.step_count:main
+sum_publisher = using_my_custom_interface_package.sum_publisher:main
+sum_subscriber = using_my_custom_interface_package.sum_subscriber:main
+

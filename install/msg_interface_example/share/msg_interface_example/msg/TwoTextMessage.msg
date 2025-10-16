@@ -1,0 +1,1 @@
+/home/computer_14/my_ws/src/msg_interface_example/msg/TwoTextMessage.msg

@@ -1,0 +1,1 @@
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_typesupport_introspection_c/msg_interface_example/msg/detail/two_num_sum__rosidl_typesupport_introspection_c.h

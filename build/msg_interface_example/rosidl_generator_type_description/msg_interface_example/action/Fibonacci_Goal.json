@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "msg_interface_example/action/Fibonacci_Goal",
+      "fields": [
+        {
+          "name": "order",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "msg_interface_example/action/Fibonacci_Goal",
+      "hash_string": "RIHS01_90ae748ed9da655203477c82e212c7b21969646c1a703d20deb37c6fbdb827eb"
+    }
+  ]
+}

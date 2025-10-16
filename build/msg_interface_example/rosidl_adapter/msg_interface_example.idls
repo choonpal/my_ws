@@ -1,0 +1,6 @@
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:msg/TwoTextMessage.idl
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:msg/TwoNumSum.idl
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:srv/PlusService.idl
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:srv/TwoStringService.idl
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:action/Fibonacci.idl
+/home/computer_14/my_ws/build/msg_interface_example/rosidl_adapter/msg_interface_example:action/Calculator.idl

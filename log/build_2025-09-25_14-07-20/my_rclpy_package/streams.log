@@ -1,0 +1,18 @@
+[0.593s] Invoking command in '/home/computer_14/my_ws/build/my_rclpy_package': PYTHONPATH=/home/computer_14/my_ws/build/my_rclpy_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/computer_14/my_ws/install/my_rclpy_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/computer_14/my_ws/build/my_rclpy_package/build --no-deps symlink_data
+[0.797s] running develop
+[0.918s] running egg_info
+[0.918s] writing my_rclpy_package.egg-info/PKG-INFO
+[0.918s] writing dependency_links to my_rclpy_package.egg-info/dependency_links.txt
+[0.919s] writing entry points to my_rclpy_package.egg-info/entry_points.txt
+[0.919s] writing requirements to my_rclpy_package.egg-info/requires.txt
+[0.919s] writing top-level names to my_rclpy_package.egg-info/top_level.txt
+[0.920s] reading manifest file 'my_rclpy_package.egg-info/SOURCES.txt'
+[0.920s] writing manifest file 'my_rclpy_package.egg-info/SOURCES.txt'
+[0.921s] running build_ext
+[0.921s] Creating /home/computer_14/my_ws/install/my_rclpy_package/lib/python3.10/site-packages/my-rclpy-package.egg-link (link to .)
+[0.922s] Installing helloworld_publisher script to /home/computer_14/my_ws/install/my_rclpy_package/lib/my_rclpy_package
+[0.922s] Installing helloworld_subscirber script to /home/computer_14/my_ws/install/my_rclpy_package/lib/my_rclpy_package
+[0.922s] 
+[0.922s] Installed /home/computer_14/my_ws/build/my_rclpy_package
+[0.923s] running symlink_data
+[0.943s] Invoked command in '/home/computer_14/my_ws/build/my_rclpy_package' returned '0': PYTHONPATH=/home/computer_14/my_ws/build/my_rclpy_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/computer_14/my_ws/install/my_rclpy_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/computer_14/my_ws/build/my_rclpy_package/build --no-deps symlink_data

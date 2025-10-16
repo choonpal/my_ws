@@ -1,0 +1,4 @@
+[console_scripts]
+helloworld_publisher = my_rclpy_package.helloworld_publisher:main
+helloworld_subscirber = my_rclpy_package.helloworld_sublisher:main
+
